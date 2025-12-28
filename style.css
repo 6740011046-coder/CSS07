@@ -1,0 +1,55 @@
+/* จัดการ์ดให้อยู่กลางหน้าจอ */
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+}
+
+
+.card {
+  width: 300px;                
+  background-color: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;            
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  text-align: center;           
+}
+
+
+.card-img {
+  width: 100%;                  
+  display: block;
+}
+
+
+.card-body {
+  padding: 20px;               
+}
+
+.product-name {
+  margin: 10px 0 5px;
+}
+
+.price {
+  color: #777;
+  margin-bottom: 20px;
+}
+
+
+.btn {
+  background-color: #2f80ed;
+  color: #ffffff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.btn:hover {
+  background-color: #1c63c7;
+  cursor: pointer;
+}
